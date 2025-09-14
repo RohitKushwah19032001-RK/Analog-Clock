@@ -1,0 +1,172 @@
+*{
+    margin: 0;
+    padding: 0;
+box-sizing: border-box;
+}
+
+:root{
+    --main-bg :#121212;
+    --clock-border: #424242;
+    --clock-bg: 			#1E1E1E;
+    --hour: #6573ef;
+    --minute:	#eaee78;
+    --sec: 	#FF5252;
+    --number :	#E0E0E0;
+
+}
+
+body{
+  background-color: var(--main-bg);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  margin-top: 30px;
+  gap: 40px;
+  color: var(--number);
+  
+}
+
+h2{
+  font-size: 60px;
+  color: #FFFFFF;
+  letter-spacing: 1px;
+  font-family: cursive;
+}
+
+.clock-main{
+  width: 500px;
+  height: 500px;
+  border-radius: 50%;
+  background-color: var(--clock-bg);
+  box-shadow: 6px 6px 12px var(--clock-border),-6px -6px 12px var(--clock-border);
+  padding: 30px;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.clock-inner{
+  width: 380px;
+  height: 380px;
+  background-color: var(--main-bg);
+  border-radius: 50%;
+   display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  
+
+}
+
+.clock-outer{
+  width: 400px;
+  height: 400px;
+
+}
+
+.pointer{
+  width: 15px;
+  height: 15px;
+  background-color: rgb(252, 248, 248);
+border-radius: 50%;
+  position: absolute;
+  z-index: 1;
+  
+}
+
+.clock-main p {
+  position: absolute;
+  font-size: 30px;
+}
+
+.n1{
+  top: 40px;
+  right:130px;
+}
+
+.n2{
+  top: 125px;
+  right: 45px;
+}
+
+.n3{
+  top: 235px;
+  right: 10px;
+}
+
+.n4{
+   top: 345px;
+  right: 45px;
+}
+.n5{
+   top: 430px;
+  right: 130px;
+}
+
+.n6{
+  bottom: 10px;
+ left: 240px;
+}
+
+.n7{
+ top: 430px;
+ left: 130px;
+}
+
+.n8{
+  top: 345px;
+  left: 45px;
+}
+
+.n9{
+   top: 235px;
+   left: 10px;
+}
+.n10{
+top: 125px;
+left: 45px;
+}
+
+.n11{
+top: 40px;
+left: 130px;
+}
+
+.n12{
+top: 10px;
+left: 235px;
+}
+
+.hour-hand{
+  width: 5px;
+  height: 140px;
+  background-color: var(--hour);
+  position: absolute;
+  transform-origin:bottom center;
+  bottom: 50%;
+  border-radius: 5px;
+}
+.min-hand{
+  width: 4px;
+  height: 170px;
+  background-color: var(--minute);
+  position: absolute;
+  /* bottom: 190px; */
+  border-radius: 5px;
+    transform-origin:bottom center;
+  bottom: 50%;
+}
+
+.sec-hand{
+  width: 3px;
+  height: 200px;
+  background-color: var(--sec);
+  position: absolute;
+  /* bottom: 190px; */
+  border-radius: 5px;
+  transform-origin:bottom center;
+  bottom: 50%;
+  
+}
